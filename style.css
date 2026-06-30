@@ -1,3 +1,57 @@
+@font-face {
+    font-family: 'Quicksand-Bold';
+    src: url('Quicksand-Bold.ttf');
+}
+
 body{
-    font-family: 'Quicksand-Bold.ttf', Arial, Helvetica, sans-serif;
+    font-family: 'Quicksand-Bold', Arial, Helvetica, sans-serif;
+    background-image: url("assets/scroller.png"), linear-gradient(to bottom, #ffdb8c, #f5ac8b);
+    background-repeat: repeat, no-repeat;
+    background-size: 196px, 100%;
+    min-height: 100vh;
+    margin:0;
+    animation: scrollBg 15s linear infinite;
+    color:#414b5c;
+}
+
+@keyframes scrollBg{
+    from{
+        background-position: 0 0, 0 0;
+    }
+    to{
+        background-position: -196px -196px, 0 0;
+    }
+}
+
+.raz{
+    
+    position: fixed;
+    bottom: -2%;
+    left: 50%;
+    transform: translateX(-50%);
+
+
+
+    width:auto;
+    height:25vh;
+    z-index: -1;
+    cursor: pointer;
+    filter: drop-shadow(1px 1px 5px #00000067);
+}
+
+.box {
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.452);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10.2px);
+    -webkit-backdrop-filter: blur(10.2px);
+    border: 2px solid rgba(255, 255, 255, 0.356);
+    
+    padding: 20px;
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 16px;
+
+    text-align:center;
 }
