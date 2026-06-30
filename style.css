@@ -34,12 +34,14 @@ body{
 
     width:auto;
     height:25vh;
-    z-index: -1;
+    z-index: 5000;
     cursor: pointer;
     filter: drop-shadow(1px 1px 5px #00000067);
 }
 
 .box {
+    position: relative;
+    white-space: pre-wrap;
     /* From https://css.glass */
     background: rgba(255, 255, 255, 0.452);
     border-radius: 16px;
@@ -54,4 +56,5 @@ body{
     border-radius: 16px;
 
     text-align:center;
+    z-index:1;
 }
